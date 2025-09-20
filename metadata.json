@@ -1,0 +1,5 @@
+{
+  "name": "Automated OMR Evaluation & Scoring System",
+  "description": "A web application to automatically evaluate and score OMR sheets using AI. Upload an OMR sheet image and provide an answer key to get instant, detailed results including per-subject scores and a question-by-question breakdown.",
+  "requestFramePermissions": []
+}
